@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حاسبة المعدل الدراسي</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="alerte">
+    <p>الرجاء أملاء الحقول المطلوبة</p>
+    <span><i class="fas fa-times"></i></span>
+  </div>
+
+  <div class="card">
+
+    <div class="title">حاسبة المعدل الدراسي</div>
+
+    <div class="inputs">
+      <div class="group">
+        <i class="fas fa-book"></i>
+        <input type="text" placeholder="اسم المادة" class="name_Math">
+      </div>
+      <div class="group">
+        <i class="fas fa-pen"></i>
+        <input type="number" placeholder="العلامة" class="Mark">
+      </div>
+    </div>
+
+    <button class="btn btn-primary">إضافة مادة</button>
+
+    <div class="subjects-container">
+      
+    </div>
+
+    <button class="btn delete-all">حذف الكل</button>
+
+    <div class="result">
+      <span>المعدل النهائي</span>
+      <span class="average-number"></span>
+    </div>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
